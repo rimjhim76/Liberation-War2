@@ -1,0 +1,30 @@
+
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/war2.png');
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .bg-primary-dark {
+            background-color: #87e2ad;
+        }
+
+        .btn-primary {
+            background-color: #e21c23;
+            border: none;
+        }
+
+
+   
+
+    

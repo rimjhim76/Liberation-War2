@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Liberation War Archive | Bangladesh</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/war2.png');
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .bg-primary-dark {
+            background-color: #064e24;
+        }
+
+        .btn-primary {
+            background-color: #e21c23;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">LIBERATION WAR</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#documents">Documents</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#interviews">Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3">Preserving the History 1971</h1>
+            <p class="lead">A digital repository dedicated to the bravery, documents, and memories of the Bangladesh
+                Liberation War.</p>
+            <a href="#documents" class="btn btn-outline-danger btn-lg mt-3">Explore Archive</a>
+        </div>
+    </header>
+    <!-- About -->
+    <section id="about" class="py-5">
+        <div class="container text-center">
+            <h2>About the Archive</h2>
+            <p class="mt-3">
+                This archive preserves the history of Bangladesh’s Liberation War of 1971.
+                It provides access to authentic documents, interviews, and photographs to educate future generations.
+            </p>
+        </div>
+    </section>
+
+
+
+    <!-- Documents Section -->
+    <section id="documents" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Historical Documents</h2>
+
+            <!-- 🔍 Search -->
+            <div class="row mb-3">
+                <div class="col-md-6 mx-auto">
+                    <input type="text" id="searchInput" class="form-control" placeholder="Search documents..."
+                        onkeyup="searchDocs()">
+                </div>
+            </div>
+
+            <!-- 🔘 Filters -->
+            <div class="text-center mb-4">
+                <button class="btn btn-dark btn-sm m-1" onclick="filterDocs('all')">All</button>
+                <button class="btn btn-outline-dark btn-sm m-1" onclick="filterDocs('treaty')">Treaty</button>
+                <button class="btn btn-outline-dark btn-sm m-1" onclick="filterDocs('declaration')">Declaration</button>
+                <button class="btn btn-outline-dark btn-sm m-1" onclick="filterDocs('official')">Official</button>
+                <button class="btn btn-outline-danger btn-sm m-1" onclick="filterDocs('high')">High Priority</button>
+            </div>
+
+            <!-- 📂 Document Cards -->
+            <div class="row g-4" id="docContainer">
+
+                <!-- Document 1 -->
+                <div class="col-md-4 doc-item declaration high">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Declaration of Independence</h5>
+                            <p class="card-text">Historic declaration of Bangladesh.</p>
+                            <p><small>26 March 1971</small></p>
+                            <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#doc1">View
+                                Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Document 2 -->
+                <div class="col-md-4 doc-item official medium">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Government Order</h5>
+                            <p class="card-text">Official wartime communication.</p>
+                            <p><small>April 1971</small></p>
+                            <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#doc2">View
+                                Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Document 3 -->
+                <div class="col-md-4 doc-item treaty high">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">International Treaty Report</h5>
+                            <p class="card-text">Foreign response documentation.</p>
+                            <p><small>1971</small></p>
+                            <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#doc3">View
+                                Details</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODALS ================= -->
+
+    <!-- Modal 1 -->
+    <div class="modal fade" id="doc1">
+        <div class="modal-dialog">
+            <div class="modal-content p-3">
+                <h4>Declaration of Independence</h4>
+                <p><strong>Date:</strong> 26 March 1971</p>
+                <p><strong>Type:</strong> Declaration</p>
+                <p><strong>Relevance:</strong> High</p>
+                <p><strong>Source:</strong> Government of Bangladesh</p>
+                <p>This document officially declared the independence of Bangladesh and marked the beginning of the
+                    Liberation War.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="doc2">
+        <div class="modal-dialog">
+            <div class="modal-content p-3">
+                <h4>Government Order</h4>
+                <p><strong>Date:</strong> April 1971</p>
+                <p><strong>Type:</strong> Official Correspondence</p>
+                <p><strong>Relevance:</strong> Medium</p>
+                <p><strong>Source:</strong> Provisional Government</p>
+                <p>This document includes wartime administrative instructions and coordination orders.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="doc3">
+        <div class="modal-dialog">
+            <div class="modal-content p-3">
+                <h4>International Treaty Report</h4>
+                <p><strong>Date:</strong> 1971</p>
+                <p><strong>Type:</strong> Treaty</p>
+                <p><strong>Relevance:</strong> High</p>
+                <p><strong>Source:</strong> International Archives</p>
+                <p>This report documents international political reactions and agreements during the Liberation War.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ================= INTERVIEWS SECTION ================= -->
+    <section id="interviews" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-2">Voices of the Liberation War</h2>
+            <p class="text-center mb-5 text-muted">
+                Firsthand accounts from freedom fighters, survivors, and witnesses of 1971.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- Interview 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <h5 class="card-title">Abdul Karim</h5>
+                            <p class="mb-1"><strong>Role:</strong> Freedom Fighter (Sector 2)</p>
+                            <p class="mb-1"><strong>Age (1971):</strong> 22</p>
+
+                            <hr>
+
+                            <p class="card-text">
+                                Abdul Karim participated in multiple operations during the Liberation War.
+                                He describes guerrilla warfare, courage, and sacrifice of fellow fighters.
+                            </p>
+
+                            <h6 class="mt-3">Interview (Audio)</h6>
+                            <audio controls class="w-100">
+                                <source src="images/vid/01 - Bappa Mazumder - Surjo Snane Chol (music.com.bd).mp3"
+                                    type="audio/mpeg">
+                            </audio>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <h5 class="card-title">Rahima Begum</h5>
+                            <p class="mb-1"><strong>Role:</strong> Civilian Survivor</p>
+                            <p class="mb-1"><strong>Age (1971):</strong> 30</p>
+
+                            <hr>
+
+                            <p class="card-text">
+                                Rahima Begum experienced displacement and hardship during the war.
+                                She shares emotional memories of refugee life and survival.
+                            </p>
+
+                            <h6 class="mt-3">Interview (Video)</h6>
+                            <iframe class="w-100" width="380" height="315"
+                                src="https://www.youtube.com/embed/FFxW6qdHPc4?si=MXIxKUthVKpmH_4r"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <h5 class="card-title">David Wilson</h5>
+                            <p class="mb-1"><strong>Role:</strong> Foreign Journalist</p>
+                            <p class="mb-1"><strong>Age (1971):</strong> 35</p>
+
+                            <hr>
+
+                            <p class="card-text">
+                                David Wilson reported on the Liberation War and helped bring global attention
+                                to the humanitarian crisis in Bangladesh.
+                            </p>
+
+                            <h6 class="mt-3">Interview (Video)</h6>
+                            <iframe class="w-100" width="480" height="315"
+                                src="https://www.youtube.com/embed/DeSM3_FFdVM?si=w9ThQIrzcXbv79o1"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- ================= PHOTO GALLERY ================= -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Photographs Gallery</h2>
+
+            <!-- 🔘 FILTER BUTTONS -->
+            <div class="text-center mb-4">
+                <button class="btn btn-dark btn-sm m-1" onclick="filterGallery('all')">All</button>
+                <button class="btn btn-outline-dark btn-sm m-1" onclick="filterGallery('events')">Events</button>
+                <button class="btn btn-outline-dark btn-sm m-1" onclick="filterGallery('people')">People</button>
+                <button class="btn btn-outline-dark btn-sm m-1" onclick="filterGallery('locations')">Locations</button>
+            </div>
+
+            <!-- 🖼 GALLERY GRID -->
+            <div class="row g-3">
+
+                <div class="col-md-4 gallery-item events">
+                    <img src="images/img2.jpeg" class="img-fluid rounded shadow" data-bs-toggle="modal"
+                        data-bs-target="#imageModal" onclick="openModal(this.src)">
+                </div>
+
+                <div class="col-md-4 gallery-item people">
+                    <img src="images/proclamation.jpeg" class="img-fluid rounded shadow" data-bs-toggle="modal"
+                        data-bs-target="#imageModal" onclick="openModal(this.src)">
+                </div>
+
+                <div class="col-md-4 gallery-item locations">
+                    <img src="images/img3.bmp" class="img-fluid rounded shadow" data-bs-toggle="modal"
+                        data-bs-target="#imageModal" onclick="openModal(this.src)">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SINGLE IMAGE MODAL ================= -->
+    <div class="modal fade" id="imageModal">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content p-3">
+
+                <!-- 🔍 ZOOM CONTROLS -->
+                <div class="text-center mb-2">
+                    <button class="btn btn-sm btn-dark" onclick="zoomIn()">Zoom +</button>
+                    <button class="btn btn-sm btn-secondary" onclick="zoomOut()">Zoom -</button>
+                    <button class="btn btn-sm btn-outline-dark" onclick="resetZoom()">Reset</button>
+                </div>
+
+                <!-- 🖼 IMAGE -->
+                <div class="text-center overflow-hidden">
+                    <img id="modalImage" class="img-fluid rounded" style="transform: scale(1); transition: 0.3s ease;">
+                </div>
+
+                <!-- ⬇ DOWNLOAD -->
+                <div class="text-center mt-3">
+                    <a id="downloadBtn" class="btn btn-dark btn-sm" download>
+                        Download
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact & Contribute</h2>
+
+            <form onsubmit="handleForm(event)" class="mx-auto" style="max-width:600px;">
+                <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+                <input type="email" class="form-control mb-3" placeholder="Email" required>
+                <input type="text" class="form-control mb-3" placeholder="Subject">
+                <textarea class="form-control mb-3" placeholder="Message"></textarea>
+                <input type="file" class="form-control mb-3">
+                <button class="btn btn-danger w-100">Submit</button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3">
+        <p class="mb-0">© 2026 Liberation War Archive | Bangladesh 1971</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Minimal JS -->
+    <script>
+        function handleForm(e) {
+            e.preventDefault();
+            alert("Form submitted successfully!");
+        }
+
+        function showImage(img) {
+            let w = window.open("");
+            w.document.write("<img src='" + img.src + "' style='width:100%'>");
+
+
+        }
+
+        // Filter
+        function filterDocs(category) {
+            let items = document.querySelectorAll(".doc-item");
+
+            items.forEach(item => {
+                if (category === "all") {
+                    item.style.display = "block";
+                } else {
+                    item.style.display = item.classList.contains(category) ? "block" : "none";
+                }
+            });
+        }
+
+        // Search
+        function searchDocs() {
+            let input = document.getElementById("searchInput").value.toLowerCase();
+            let items = document.querySelectorAll(".doc-item");
+
+            items.forEach(item => {
+                let text = item.innerText.toLowerCase();
+                item.style.display = text.includes(input) ? "block" : "none";
+            });
+        }
+
+
+
+
+
+
+
+        <!-- ================= gallery ================= -->
+
+        let scale = 1;
+
+        // Open modal + set image
+        function openModal(src) {
+            scale = 1;
+
+            const img = document.getElementById("modalImage");
+            img.src = src;
+            img.style.transform = "scale(1)";
+
+            document.getElementById("downloadBtn").href = src;
+        }
+
+        // Zoom In
+        function zoomIn() {
+            scale += 0.2;
+            document.getElementById("modalImage").style.transform = `scale(${scale})`;
+        }
+
+        // Zoom Out
+        function zoomOut() {
+            if (scale > 0.4) {
+                scale -= 0.2;
+                document.getElementById("modalImage").style.transform = `scale(${scale})`;
+            }
+        }
+
+        // Reset Zoom
+        function resetZoom() {
+            scale = 1;
+            document.getElementById("modalImage").style.transform = "scale(1)";
+        }
+
+        // Filter Gallery
+        function filterGallery(category) {
+            let items = document.querySelectorAll(".gallery-item");
+
+            items.forEach(item => {
+                if (category === "all") {
+                    item.style.display = "block";
+                } else {
+                    item.style.display = item.classList.contains(category) ? "block" : "none";
+                }
+            });
+        }
+
+
+
+    </script>
+
+</body>
+
+</html>
